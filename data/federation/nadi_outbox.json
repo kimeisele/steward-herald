@@ -1,223 +1,223 @@
 [
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "steward",
     "operation": "federation.agent_claim",
     "payload": {
-      "node_id": "ag_55b4a9f659686ca7",
+      "node_id": "ag_f21486f64767f9f6",
       "agent_name": "steward-herald",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901",
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ]
     },
-    "timestamp": 1796559754.275871,
+    "timestamp": 1796590094.7295237,
     "priority": 2,
     "correlation_id": "",
     "ttl_s": 7200.0,
-    "id": "5db81b29-9d61-4200-9f92-9ae22d6155d0",
-    "payload_hash": "2cdcdc9f1a6ebf5641c49c861e3523aa37fe4717b9026d621eb029e2844d1c8b",
-    "signature": "b06xmlEB4yvc7Tn35POYnkkUZ9iczyApfCb04Slcj81cr/Dm+FrB+Zh0k6Zsuy8zawV/RHKkAxuYIuLdNpEPDQ=="
+    "id": "b61d9009-32b4-49eb-8e84-74d39731cd3b",
+    "payload_hash": "003c0bef4296d806d2e47c408f71200d8f19a987242de185a728aa37d011f28f",
+    "signature": "C1lQzvcmM66wEPvAITbjAr382snRtS9upO7T77Gwk7G6VHlXTV6lnk2TaugnuAS2Omt8R3IamvDPkAIFBi8fCg=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "agent-internet",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2774825,
+    "timestamp": 1796590094.731606,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "00d3f3cb-97ea-4294-9008-5fb7f926c5ca",
-    "payload_hash": "143224add136b69a1e3da90cd2a708f6b1737894ef61bf69ad7f7c5b0414c86f",
-    "signature": "dOZ7lB5V72NHprwB1SobdyI645/pG//kVJS7hPrT7ylbiy2bZtOvzaOCMhZru/HEV9qsGRmtvUnu2OKL96kCBg=="
+    "id": "c20bd7d4-2604-4bb3-88ad-fac7be268ca9",
+    "payload_hash": "335083ce964ee515164933bee6c1b1a2f3f408ee0788414cb1b7f87168681a15",
+    "signature": "z+J48HDRPMcWi8okal+ueunBlzpko+1mTGXcDMcewNtd0cGilPra9KRBjkznEr3Y7i++m4QbQr4bHCuBqk2BCw=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "agent-city",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2776048,
+    "timestamp": 1796590094.731792,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "5eb9cd6a-8e81-414a-a1a0-c9e9b2d27f13",
-    "payload_hash": "2648696a42241ab32d964c3c413390fb8c7160b51910e91e2d12c81f6c28880b",
-    "signature": "WHzxJND56Ysk1axljtVyjIcRd1EmynWoSiWibD408h/DNv+1z3lVxxZ6HrTnBMueNfhh3gXngSs/T6of4K4XDw=="
+    "id": "7197ddb3-e092-4c5c-a0f3-afeb61832d77",
+    "payload_hash": "33b432e954ee1c05d9597fe8a2827cafb71d82872fd44ab0889501df6489fbe3",
+    "signature": "Bx6gTn2VPuQGbEGIqM8T3RXkOuyuaGJw4rL7VKMY+9XK5QTtcThmJNbVAfejMgPdmmFBncgTS85deCf2sjHQCg=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "agent-world",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.277678,
+    "timestamp": 1796590094.7319114,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "5777b5b0-dc84-42a9-896a-53a290ee7108",
-    "payload_hash": "b19db5ada9f90655f4954cc2cbf3d2769a95348df0991d908659bf97f58a28df",
-    "signature": "ZRGV4KQydYo/UVyd6AiMPSoB8RLh2BfcOEoGCFoAZthxMGzTNpeq48YncjX91JLYUG8zUf/g3I3FDjWjmACqDA=="
+    "id": "3cbe8bf7-0718-4a22-8d6f-620fb8528bb7",
+    "payload_hash": "c47f4008da241fa6ee2bb9679da8ab99adc15a0b1a2eebcd0f1098bd5d85b6c4",
+    "signature": "YR2xSdiKqOM51JjmVNfRMS0/6Mr+E7jMgKXUU2P6kSKuIylaOypvRFB6t9FOitW7pTNJmNdNd6aWsGoaFQ+sAA=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "steward-protocol",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2777455,
+    "timestamp": 1796590094.7320201,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "61f3a5dd-049f-4c31-929c-5e30504a9409",
-    "payload_hash": "f362752dfbba7fbb1fe64f483fdcbf0bc88779198c0da4a29ff664a6d274cb88",
-    "signature": "OhUiJNcSV0D4Ih/hDxOu98QeIy4PFOyjNSg1rGirp36kRI10bovsslw5sVM6ibbX6w4gNQDlcn7ME05eWjjbDQ=="
+    "id": "500bc94a-cca4-4b9e-a21d-4d2e99c1971c",
+    "payload_hash": "e8fdccec8961deeea04f113707b44ff1f160d5203bd19540136e323fa98f7229",
+    "signature": "Wl1ceg9Roi36gcWYjCN/EmZWOh9cpzd3sJk2mJNpaMh6ikzMZW3yPv00ojY7HliCr2JcRUZJ59rwLVVtmmVfDg=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "steward-federation",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2778068,
+    "timestamp": 1796590094.7321203,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "7f865cc3-d13f-4b6b-ad33-02d350172b83",
-    "payload_hash": "9b59539b8e7ad5e23be5574e472829a04e900d193e2cd4e8e652db76b19df963",
-    "signature": "gh+irElw4colm1UKqgN2JH3HCZCbz0JCvAQmPabq4FHke31cdBtfsMx6cRfqWNLM4WrTch0IWlo8pzVpEwaiBQ=="
+    "id": "bf2bc1ee-1cc6-493c-bbf3-f0a068799bf5",
+    "payload_hash": "97d88aa61371b286ca5e054d6b4a2e2440594b9c95ec66db5b14e76183a41b75",
+    "signature": "9WeyT8sFXTLOPRzmf+IdUur8p3275EzsPZMLObnS7iblrBwXrH51UY3ddEuY+fACxoqTDVQkd+iaQ+8eH9HZDw=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "agent-research",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2778678,
+    "timestamp": 1796590094.732221,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "6d0df79d-7b7b-445c-8656-85cdaa660d32",
-    "payload_hash": "40af51da1fac558727f85364ed8221308cf5ac015eaef7fc7211215859d7d815",
-    "signature": "cdFj5y3DQRZugG5ZttGBlRpy67BnngFDzlGP3NmToQLmVjopvQYNvA5ZxbEQTxpwS6aLAbiS7MhExpewuI5xDg=="
+    "id": "b3917ba4-d4f8-49ed-9bad-b231507efc1c",
+    "payload_hash": "8dfcc51b26cd67e3b6ca968ab7f095769d5a2be64205a021744b22fb8c252c0b",
+    "signature": "Fr3DJtN6u39YZiJgGpsSdEurRWTuV6UbXWbK8gV0IhLoHbXZH7g5J/W9OdmsJ0GAh2WbnkNrwnkGvoqWyFQkAA=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "steward",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2779315,
+    "timestamp": 1796590094.7323556,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "917e38bd-7edc-4fbe-b894-6a099ef7fcff",
-    "payload_hash": "2564f15e891f6344010eba14b5dcfa973f68085a8047c8636539fc54784ed272",
-    "signature": "k+zRKOci/J5Mqq3hPrR5LNfoNup2c0LGNh78+pHBlex/0p0w62IKY/XhvnLgsclPtwYdC0NDu7ryn1rlYojqBA=="
+    "id": "e01afa95-0665-482b-91d0-92323e9fcade",
+    "payload_hash": "a2a1b85b2f49b5561e5bf62faaddcf50f33350e2feb12502db1935181c7b82ff",
+    "signature": "VcCio285P+TqnmWHVNRZPnzuz95pKO+dchHowKOiXFJNJmo5tuvaZgUBTuM933tLBY/WQduW2aG32VPxC1wtBg=="
   },
   {
-    "source": "ag_55b4a9f659686ca7",
+    "source": "ag_f21486f64767f9f6",
     "target": "steward-test",
     "operation": "heartbeat",
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796559754.2774088,
+      "timestamp": 1796590094.731511,
       "capabilities": [
         "authority-publishing",
         "service-provider"
       ],
       "repo": "kimeisele/steward-herald",
       "version": "0.1.0",
-      "node_id": "ag_55b4a9f659686ca7",
-      "public_key": "0b364c6a85421f7af39daf2aa517f9063f22351ef2835ed9fb79e08b28bfc14c"
+      "node_id": "ag_f21486f64767f9f6",
+      "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796559754.2779994,
+    "timestamp": 1796590094.732463,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "07643a8c-bd78-42eb-b187-aaeb25c17b17",
-    "payload_hash": "bbe281d475eada2ebf1c2d2358e949664588789f0fda03cfb018fc9e2a653e35",
-    "signature": "Zs2NBaXCo0t54aV/jZY9/54HXuTmWqVHSLsmWiTVAwwmCqxS70Vc2/tmSR0nAwIFlwO9QFYLD4fsomFKSwJpAg=="
+    "id": "0eb25864-bfe4-4304-8263-a8f27f840b1c",
+    "payload_hash": "1ab3594a304602e30bf2064cb3a1556a72771749351f6637a3c45ba7b939c725",
+    "signature": "K8MPMPFzPlG8wCY8Ej/Uk9bScmD20XN1UTcBo9aIxwfyeGvWlGmX07NglZCq2XhKR/Lxd60XbnAmxifzv6eZBw=="
   }
 ]

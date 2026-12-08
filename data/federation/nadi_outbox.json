@@ -12,13 +12,13 @@
         "service-provider"
       ]
     },
-    "timestamp": 1796692729.2925582,
+    "timestamp": 1796731653.8425272,
     "priority": 2,
     "correlation_id": "",
     "ttl_s": 7200.0,
-    "id": "e17d91b2-0333-4a35-9995-80148d9af0de",
-    "payload_hash": "ecc064e33b71f6c4251fec9315e193f0d9a75fd6e0389ca4a25c0596aa96285f",
-    "signature": "6EbpDDDV9BWP7NlCoDk+jXyJidh81ewY3A0Ejbpv3iZbn8+hO7B3nNnX9pJe+vGk8ryT+LPBd8RrEdBdlYUiDA=="
+    "id": "93503941-2940-408e-9f74-11cec75dccae",
+    "payload_hash": "b66c0320becd49a88acbf717fc2210e08000272581d9587d0e5a7e743b3c5b31",
+    "signature": "HyUK9e0eGzfGMNxHJ4Tn5Uw4VoD4OTmbS+YalAadBxdlZOZTmPhi2x5S3pqIzIfljMV0xAy1yBJN0qfElYlxBw=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -27,7 +27,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -37,13 +37,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2962174,
+    "timestamp": 1796731653.8449664,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "e0cdd640-449e-4323-b6dd-1db818f7010f",
-    "payload_hash": "4557880e0a8f4b3d0629bbb8554ee233f629712cd5f34b13f994831cb7dd02da",
-    "signature": "LMr/UcEXkP8IdQx9N43WPQe/sJ6KcSDY2STU5Aj4LGjUI2HxempFh0NEdMVdd8tYyNbC4Tt6bmnVsMVBPPlFCg=="
+    "id": "20cccd8a-68c2-408b-89d9-4364e85951ab",
+    "payload_hash": "a2367cbe44780b52cff15b40036618437996455c8e3f3d735d55b565482e40d3",
+    "signature": "1RdEwpYpY/92QPlMncP8Ttm7sowJZviNGFnm0MSBSgRRVG/O17dh5ATHa081ayXhZdjbSpC6TXeTchfpJw5nCw=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -52,7 +52,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -62,13 +62,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2964325,
+    "timestamp": 1796731653.845151,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "567bde5b-c790-432a-91d8-c476afdf9894",
-    "payload_hash": "99c845d8c26c4da6fb8708d087a2064049b1fde1552ae845a4ea4e874c8da487",
-    "signature": "iswH/1q7raQcmVOV3sfsu9A7BLUM/ZcUgtbzQKMQ5cEbuGeMoAXwz/Pj+KM3pWjGfmgiqtWf1oaO0nJ3wEpsDw=="
+    "id": "a697c572-7721-420d-85f2-3772c7d4f96a",
+    "payload_hash": "33c76fab397da492579f37ac4cc026b8f72f67b62c300f4cb2e8954d31ea6da0",
+    "signature": "pQYQnt+NYrQacrINs9XA/tSMeGTCTWHf3Xu0K+QW84H5DjKtJVyb0MzEpOvDyxZMDG935tg0jNgyNh8lmXlQDw=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -77,7 +77,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -87,13 +87,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2966175,
+    "timestamp": 1796731653.8453498,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "2c250870-442c-4b09-9638-60c83396ea7b",
-    "payload_hash": "efa57a1631a7e591bfb656eb5407d181d94e804e8b1bcf5a497d6111b66a0bc3",
-    "signature": "Y95Le8NPZaNzdfWw2qXdpQ9lki2xV/a6vY+efcpPChMc3cByTyVLWJ9vl1Z3UNnBxsTaARdo6qXBNA6pvQe3Aw=="
+    "id": "e1b55ff5-85fc-44a2-bc5f-43dfbc30d599",
+    "payload_hash": "97b0fb0fe5dcb697e5813c8388572645ad6a25f00ca216651c4e90819b83afd7",
+    "signature": "VfmV21A09WBCBOVzgiPXww4BfKHOTj7YgEkdWmQvb5va9KCoH83jWAJp6H1Z8QH6ouZQWO39iiewUBiocSAEAA=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -102,7 +102,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -112,13 +112,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2967985,
+    "timestamp": 1796731653.8455038,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "17cf1faa-b0b6-4b0c-a418-c24b6fd9fb60",
-    "payload_hash": "c19959640572eccd6889319835f4d12ef2cc2a6eb983481f7f7fa1c37a68fab3",
-    "signature": "OfhEgsNqz8WpgdFWXdNFLt4X5pAp9opq5eH/YmYUnf6NqAuxM1hHlVK2XZeBrVGenVzc8nKVFsH6atnn8PctAw=="
+    "id": "4bfaed1e-4d43-4288-9071-a53a921c17cd",
+    "payload_hash": "20052a6baf1421e7696c04ee3d040b1d6c0867b4661f816f491a7fcd65cfe6db",
+    "signature": "jFqMCWnVWBm6dLR/5pyH6N0wB3G91jD/7PJoC6Jps2YJm1k/VnSnblnp9N32kimLtjfI88rjFOmnbAxx/9VqBA=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -127,7 +127,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -137,13 +137,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.296962,
+    "timestamp": 1796731653.84564,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "62206e55-7b97-42cb-9ac1-b450bef2dce2",
-    "payload_hash": "ea4c4ecba69843bd1ce9b194c4dc1bf2c0ad9a81bfeecbc50adb2b8253f5886c",
-    "signature": "RzS1HD3BgcnUZ5+/4BypTbMTlmPmFXSFmZInOUewTKM6re50bWHZKpEeYX0uL6NR9QEwUiwC3CXQUQ04uIRQCw=="
+    "id": "c7ca246a-332b-402f-81ca-40b473e5304d",
+    "payload_hash": "fe6b71311fe6ae248965442fd0d0ae47364da5dbb5e5a519e8929641e9e4b178",
+    "signature": "dt5Qb+YRHxadmJOL+wFGrDgVxUjdztTkHc56nahQvjmqcU4Ii9z8ZoCDDy9TvDprJEch4evhL8cMUbNuVi0nCA=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -152,7 +152,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -162,13 +162,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.297141,
+    "timestamp": 1796731653.845773,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "2eb33260-6d5d-4bbb-a906-3156c9f9fa60",
-    "payload_hash": "f517a7fdd3c14e46b7cc3ff54edc14ba01109e9b4461c1122c7c6112359659c4",
-    "signature": "ARg9Gucg5EwVpiSf9Baq066TlqQBSt0gXZjTEmOEDi/W1Na4bl/BY3vfXyV1uGDO1RIUeTU9o+g+OJgF0k+iBQ=="
+    "id": "0ce3eccc-e232-4d0a-a828-052f8097ab18",
+    "payload_hash": "d4ae933a9d0a6c8c32d2ed8d743dc55364c114aa5b8e07881a726e8ebc1f27d5",
+    "signature": "Egwy0CD6uFN6PHeBShvKgNsWqJs/UmykOZxQPj5LHs5PoqHZVqkV4N2Pgco46jHiG3eVOa0UrxAFdFmDKgHUDA=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -177,7 +177,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -187,13 +187,13 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2973447,
+    "timestamp": 1796731653.8459074,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "2f4aa84c-1e06-4432-a763-9d817eed7ba0",
-    "payload_hash": "3d22db121e1f50709967faa29c450088af2810a8d5b48a4f431cc195dce77ebe",
-    "signature": "4c476hsf4Dg5Mkbdcu8A0nwIScxtQwMUPJZtV3umJ5B5/JDUf8uMhALt2AHN2wTFB2kuVFDhnHaOl4aGbMg6BA=="
+    "id": "d728ef4a-7766-4bc0-adb6-6ed01baa98d1",
+    "payload_hash": "d047a80fa5e07fc76c21231fc9b6f9170fd2f907352d7e24546e659df9104118",
+    "signature": "wM6b9XTKCbb+Pdzlv1MKHnIQbojHHzNpZzO4d8hfOGTq97rzg8rLVNO9ug5MnA72yvAx+77s30dgtpP9ycRPDg=="
   },
   {
     "source": "ag_f21486f64767f9f6",
@@ -202,7 +202,7 @@
     "payload": {
       "agent_id": "steward-herald",
       "health": 1.0,
-      "timestamp": 1796692729.2961097,
+      "timestamp": 1796731653.8448498,
       "capabilities": [
         "authority-publishing",
         "service-provider"
@@ -212,12 +212,12 @@
       "node_id": "ag_f21486f64767f9f6",
       "public_key": "33093e3c2ee13592ea39b229e4ee556fcbe1fd7961ea86a1432e6081d7588901"
     },
-    "timestamp": 1796692729.2975245,
+    "timestamp": 1796731653.8460462,
     "priority": 1,
     "correlation_id": "",
     "ttl_s": 900.0,
-    "id": "9a7857ea-6f9c-4903-aaa5-7cfd034639e8",
-    "payload_hash": "49ce49d42d693b4ac6aeb0916a78b6b092b7eec89435dd2f766117aa333a39c4",
-    "signature": "JQcvoBQasN35h/l+AkklPngqCPmlkE/76S21Ngoki6y3qIg7/gzvIp+27O0NeaWAKpzbC3dk8yOYWclF7WgzCA=="
+    "id": "a1d91b07-4bea-4c01-847c-31591c07f6f5",
+    "payload_hash": "c82001604d1a754237a3da01cfe6e50511ecbf0d471e16aecdf77a99adc9152f",
+    "signature": "cDzP/TltsabuEF8IP8SzZu1LYxiTV3BIeb4ysySewTLQSJ5xRJ3qfz+Dc4mzuhW+/fdhRTACDcEJRYqvaa+HDg=="
   }
 ]
